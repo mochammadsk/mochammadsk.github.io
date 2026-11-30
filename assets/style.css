@@ -637,6 +637,7 @@ a,
     gap: 8px;
   }
   .github-calendar-content {
+    overflow-x: hidden;
     scrollbar-width: thin;
     scrollbar-color: #b9c0c7 transparent;
   }
