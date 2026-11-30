@@ -636,11 +636,6 @@ a,
     grid-template-columns: 26px minmax(0, 1fr);
     gap: 8px;
   }
-  .github-calendar-content {
-    overflow-x: hidden;
-    scrollbar-width: thin;
-    scrollbar-color: #b9c0c7 transparent;
-  }
   .github-calendar-content::-webkit-scrollbar {
     display: block;
   }
